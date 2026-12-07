@@ -82,3 +82,4 @@ a603cadbe6b8b38b33e29ccdf61b5bb173b325b200a62242565c606402283bf8  kernel/samsung
 8b796cbd3fa6be6e7a89bad802f0ea05d7d4553551d54a90426bc95d444cdbeb  kernel/samsung/universal8890/0017-bpf-resolve-constant-branches-and-verify-cyclic-path.patch
 95c227e3215b37338aa88dc5f6d8cfe9275cb20a31cdebf1f8ca9c9ca8ec853d  kernel/samsung/universal8890/0018-cpufreq-times-use-the-legacy-seq_file-delimiter-API.patch
 c3f0edf25177e605d2747540b64509256f36a2dd1285f2e9eb9676c97f8482dd  kernel/samsung/universal8890/0019-bpf-preserve-constant-ALU-results-through-loop-exit-.patch
+75eef5c401a165ce4aa710d759e4894ac1c302a204a38a3dc7ac3d0efc03b8aa  kernel/samsung/universal8890/0020-leds-s2mpb02-keep-Exynos-8890-torch-lit-across-suspe.patch

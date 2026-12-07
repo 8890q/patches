@@ -47,4 +47,20 @@ git -C kernel/samsung/universal8890 am \
 ```
 
 patches.json records the base/target trees, commit IDs, patch IDs and SHA-256
-hashes. All 19 patches replay in an isolated Git index to the exact target tree.
+hashes. All 20 patches replay in an isolated Git index to the exact target tree.
+
+
+## Torch during suspend
+
+Patch 0020 restores the Exynos 8890 torch's I2C latch, matching 3.18.
+The GPIO path introduced by the 4.4 driver loses CAM_TORCH_EN when the
+herolte/hero2lte sleep pin configuration pulls GPC0-3 down. Android still
+reports the torch as enabled because no userspace off request occurred.
+The fix keeps the light under PMIC control while the CPU sleeps. The GPIO
+off sequence and camera/factory flash control are preserved.
+
+Validation for this patch: 3.18 source comparison, all four herolte/hero2lte
+sleep GPIO configurations, checkpatch, whitespace checks and exact tree replay.
+No compilation or device testing was performed. An unplugged screen-off torch
+test lasting at least ten minutes, followed by torch off and camera flash
+checks, remains pending.

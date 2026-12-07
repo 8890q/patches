@@ -1,0 +1,32 @@
+From e7aea8d6b24737bf92eb140c99d3cbab01a1791c Mon Sep 17 00:00:00 2001
+From: ivanmeler <i_ivan@windowslive.com>
+Date: Mon, 7 Dec 2026 08:02:01 +0000
+Subject: [PATCH] leds: s2mpb02: keep Exynos 8890 torch lit across suspend
+
+The 4.4 GPIO torch path drives CAM_TORCH_EN on GPC0-3, but herolte and hero2lte configure that pin as an input with a pull-down in suspend. The light goes out while Android still reports torch mode enabled.
+
+Use the PMIC I2C torch latch on Exynos 8890, matching the working 3.18 driver. Preserve the GPIO off sequence that clears both control pins and the camera/factory flash path. This permits deep sleep without adding a wakelock.
+---
+ drivers/leds/leds-s2mpb02.c | 9 +++++++++
+ 1 file changed, 9 insertions(+)
+
+diff --git a/drivers/leds/leds-s2mpb02.c b/drivers/leds/leds-s2mpb02.c
+index d15c30a74341..c043bc66c776 100644
+--- a/drivers/leds/leds-s2mpb02.c
++++ b/drivers/leds/leds-s2mpb02.c
+@@ -114,6 +114,15 @@ static void led_set(struct s2mpb02_led_data *led_data, int turn_way)
+ 	int id = data->id;
+ 	int value;
+ 
++	/*
++	 * GPC0-3 is pulled down in suspend on Exynos 8890. Use the PMIC's
++	 * I2C torch latch, as in 3.18, so the light survives deep sleep.
++	 * Keep GPIO off handling to release both pins back to the camera.
++	 */
++	if (IS_ENABLED(CONFIG_SOC_EXYNOS8890) &&
++	    id == S2MPB02_TORCH_LED_1 && data->brightness != LED_OFF)
++		turn_way = S2MPB02_LED_TURN_WAY_I2C;
++
+ 	if (turn_way == S2MPB02_LED_TURN_WAY_GPIO) {
+ 		/* Turn way LED by GPIO */
+ 		value = s2mpb02_led_get_en_value(led_data, 0);

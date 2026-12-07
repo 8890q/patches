@@ -502,7 +502,7 @@
     {
       "project": "kernel/samsung/universal8890",
       "base": "dcadf09ba0cd4215c5e1ad4bff2bf6edc4f85db2",
-      "head": "57af758d2bf2298690bfba532d461ca79d55afc9",
+      "head": "e7aea8d6b24737bf92eb140c99d3cbab01a1791c",
       "upstream_url": "https://github.com/8890q/android_kernel_samsung_universal8890",
       "upstream_branch": "lineage-24.0",
       "patches": [
@@ -638,11 +638,18 @@
           "subject": "bpf: preserve constant ALU results through loop-exit masks",
           "patch_id": "46536288081703beaa2ef3a12a2dfd4e47e9db0c",
           "sha256": "c3f0edf25177e605d2747540b64509256f36a2dd1285f2e9eb9676c97f8482dd"
+        },
+        {
+          "file": "kernel/samsung/universal8890/0020-leds-s2mpb02-keep-Exynos-8890-torch-lit-across-suspe.patch",
+          "commit": "e7aea8d6b24737bf92eb140c99d3cbab01a1791c",
+          "subject": "leds: s2mpb02: keep Exynos 8890 torch lit across suspend",
+          "patch_id": "016f196bf10f6f5bdf66c01989815acb67997c70",
+          "sha256": "75eef5c401a165ce4aa710d759e4894ac1c302a204a38a3dc7ac3d0efc03b8aa"
         }
       ],
       "base_tree": "8fe0d80ad40dd8f157b379eca962c3a822b68caf",
-      "target_tree": "7d40134b25fcfc002500babab7548f994267b007",
-      "validation": "PASS: exact tree replay; herolte kernel build, boot and device tests"
+      "target_tree": "266f53a03f5fd93fbab22bcf4ec0fe1ed3c9f20c",
+      "validation": "PASS: exact tree replay; torch change passes static review and checkpatch; not compiled or device-tested. Earlier kernel testing is recorded in README.md."
     },
     {
       "project": "packages/modules/Connectivity",
