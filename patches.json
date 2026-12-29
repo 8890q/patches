@@ -1,36 +1,43 @@
 {
   "version": 1,
   "lineage_branch": "lineage-24.0",
+  "audit_date": "2026-12-29",
   "projects": [
     {
       "project": "bionic",
       "base": "ff3bb041547924ac1a7504e4b3bd3ea18169ca2f",
-      "head": "42129ac0473fa3a0b60763be7f28e7853fc51b43",
+      "base_tree": "2cd0cc579e3f22708348bc20f88c9e74c048ae18",
+      "target_tree": "f119133103993474bf8ec14737f5b52cd331b502",
       "upstream_url": "https://github.com/LineageOS/android_bionic",
-      "upstream_branch": "lineage-24.0",
+      "upstream_revision": "refs/heads/lineage-24.0",
+      "applied_head": "72020a097a8de5b0ad35cf1c63b42237be4c4ad8",
+      "applied_base": "ff3bb041547924ac1a7504e4b3bd3ea18169ca2f",
       "patches": [
         {
           "file": "bionic/0001-linker-partially-allow-text-relocations.patch",
           "commit": "42129ac0473fa3a0b60763be7f28e7853fc51b43",
+          "applied_commit": "72020a097a8de5b0ad35cf1c63b42237be4c4ad8",
           "subject": "linker: partially allow text relocations",
           "patch_id": "f8c888abad045e968b4142726175ae7b3760c139",
           "sha256": "eb76481281290e57db7ac8cef477791c48a74519698bc912f45a6085dfb7317e"
         }
       ],
-      "base_tree": "2cd0cc579e3f22708348bc20f88c9e74c048ae18",
-      "target_tree": "f119133103993474bf8ec14737f5b52cd331b502",
-      "validation": "PASS: exact tree replay"
+      "validation": "PASS: complete patch series replayed on the published upstream revision using a temporary Git index"
     },
     {
       "project": "build/make",
       "base": "90d006387398ae6899145e6531a304500cfa0f70",
-      "head": "78c73e294bd2372ef98055a986e1001c163b5227",
+      "base_tree": "a5af0d6db3fffd45c0627f23cc9cb61fe713a3d8",
+      "target_tree": "2557379c837bca3a235fe306ff1707e393fd6483",
       "upstream_url": "https://github.com/LineageOS/android_build",
-      "upstream_branch": "lineage-24.0",
+      "upstream_revision": "refs/heads/lineage-24.0",
+      "applied_head": "4ee623d852737c9ae4412cb72194eac5245446c9",
+      "applied_base": "90d006387398ae6899145e6531a304500cfa0f70",
       "patches": [
         {
           "file": "build/make/0001-build-Add-support-for-device-tree-in-boot.img.patch",
           "commit": "1787e1f0b409503bc74c72a9f98793d9e43cb80f",
+          "applied_commit": "615b4955c308bc5f13b7cad863a4b4ae715e53ca",
           "subject": "build: Add support for device tree in boot.img",
           "patch_id": "2de9cbca83aa8c32aadce0b342f04581d5a37258",
           "sha256": "aa14a730c6703a7f814650b4c04109b3764f52cfe29b70c10e04383591463203"
@@ -38,82 +45,112 @@
         {
           "file": "build/make/0002-build-Squash-of-allowing-a-device-to-generically-define-its-own-headers.patch",
           "commit": "78c73e294bd2372ef98055a986e1001c163b5227",
+          "applied_commit": "4ee623d852737c9ae4412cb72194eac5245446c9",
           "subject": "build: Squash of allowing a device to generically define its own headers",
           "patch_id": "b4ae3c69af6dab837b541d8d099c68166d0294ee",
           "sha256": "daf32ba1e39e4c0d9a40b42bdcc32e788f4aa16222acf93cb27bbe72efd77fc3"
         }
       ],
-      "base_tree": "a5af0d6db3fffd45c0627f23cc9cb61fe713a3d8",
-      "target_tree": "2557379c837bca3a235fe306ff1707e393fd6483",
-      "validation": "PASS: exact tree replay"
+      "validation": "PASS: complete patch series replayed on the published upstream revision using a temporary Git index"
     },
     {
       "project": "build/release",
       "base": "c85f4aebe46714235599a9bd6430a0fe30c6e8d5",
-      "head": "bf2a16f2ae55120a0e9269090760675d66c84f3c",
-      "upstream_url": "https://github.com/LineageOS/android_build_release",
-      "upstream_branch": "lineage-24.0",
+      "base_tree": "aa508d3c80985fd3eb96e5c0b1adaa3eb72a7c1a",
+      "target_tree": "67be83fb4a3c7c3b609d8a21dc5359ea8d3f2826",
+      "upstream_url": "https://android.googlesource.com/platform/build/release",
+      "upstream_revision": "refs/tags/android-17.0.0_r1",
+      "applied_head": "b658cea81a441c772816fd9f51535fe2ca9d4c7e",
+      "applied_base": "c85f4aebe46714235599a9bd6430a0fe30c6e8d5",
       "patches": [
         {
           "file": "build/release/0001-Disable-trade-in-mode-globally.patch",
           "commit": "bf2a16f2ae55120a0e9269090760675d66c84f3c",
+          "applied_commit": "b658cea81a441c772816fd9f51535fe2ca9d4c7e",
           "subject": "Disable trade-in mode globally",
           "patch_id": "938993f08d0a1abc3c0c2e9c19ae94ddc897d06c",
           "sha256": "10e9677b32bb8b9c16a9fdbb6eb8dd5850294870f6891c79dc504e86c62fce13"
         }
       ],
-      "base_tree": "aa508d3c80985fd3eb96e5c0b1adaa3eb72a7c1a",
-      "target_tree": "67be83fb4a3c7c3b609d8a21dc5359ea8d3f2826",
-      "validation": "PASS: exact tree replay"
+      "validation": "PASS: complete patch series replayed on the published upstream revision using a temporary Git index"
     },
     {
       "project": "build/soong",
-      "base": "a528a88bd553d2a449ad9338a3e944b89a164971",
-      "head": "50ccdd09125daa85df43c09ad5d72eae0ee9b6a0",
+      "base": "e25cd8c9937ec7a739a209a310986064d4785dce",
+      "base_tree": "bac2e490dc5e57aaa36deda0b4cb8189dff79d59",
+      "target_tree": "6fb46c8ec8b40b879ea6761f977751af01413173",
       "upstream_url": "https://github.com/LineageOS/android_build_soong",
-      "upstream_branch": "lineage-24.0",
+      "upstream_revision": "refs/heads/lineage-24.0",
+      "applied_head": "4793feee6c2d6554a2574125063492a37ab95045",
+      "applied_base": "a528a88bd553d2a449ad9338a3e944b89a164971",
       "patches": [
         {
           "file": "build/soong/0001-soong-allow-overriding-header-files.patch",
           "commit": "50ccdd09125daa85df43c09ad5d72eae0ee9b6a0",
+          "applied_commit": "4793feee6c2d6554a2574125063492a37ab95045",
           "subject": "soong: allow overriding header files",
           "patch_id": "6da0c3df3c55b8f5bb86bde000e866fb409cf662",
           "sha256": "f8abdd872280d4fe42ec8da760659833b806d8903fae16cc5f67e7dab2cbb027"
         }
       ],
-      "base_tree": "6cb3c4e356598a6ff00011ad02fa63c0ac46ca11",
-      "target_tree": "5fc9aa4ce375767fbe4dfbb0a9cbc46907770947",
-      "validation": "PASS: exact tree replay"
+      "validation": "PASS: complete patch series replayed on the published upstream revision using a temporary Git index"
     },
     {
       "project": "device/lineage/sepolicy",
-      "base": "058a97c7878264ad93541e1d1e871d04d65b4f4e",
-      "head": "c7c2678ef078546be6fa43efdf2382723714237d",
+      "base": "d6071a6cf321eb14fbab96b9c2910ea5eccb5baa",
+      "base_tree": "22882a7ff13976929db6679849baa66c59023190",
+      "target_tree": "e49154d4317954a939909e0fd5a641142d3374ff",
       "upstream_url": "https://github.com/LineageOS/android_device_lineage_sepolicy",
-      "upstream_branch": "lineage-24.0",
+      "upstream_revision": "refs/heads/lineage-24.0",
+      "applied_head": "c7c2678ef078546be6fa43efdf2382723714237d",
+      "applied_base": "058a97c7878264ad93541e1d1e871d04d65b4f4e",
       "patches": [
         {
           "file": "device/lineage/sepolicy/0001-vendor_hal_soter-comment-out.patch",
           "commit": "c7c2678ef078546be6fa43efdf2382723714237d",
+          "applied_commit": "c7c2678ef078546be6fa43efdf2382723714237d",
           "subject": "vendor_hal_soter: comment out",
           "patch_id": "4e70f70146ba2162d48754901c574dbe33bf6f9b",
           "sha256": "15b1817910ca41eaccef82091dcffa136c4bcec01968310fe4227f5681899f16"
         }
       ],
-      "base_tree": "d4ee4c3e6b0ac67c1ec8e55e9fc34c23959fdda1",
-      "target_tree": "beb6f6f6458a611e5cdbaefaf311dabcf71e4de4",
-      "validation": "PASS: exact tree replay"
+      "validation": "PASS: complete patch series replayed on the published upstream revision using a temporary Git index"
+    },
+    {
+      "project": "external/wpa_supplicant_8",
+      "base": "4d70ee052a9f65038a24ec7ea2f2bb3f92b17277",
+      "base_tree": "9d58a96a986dd304d27575a493351049b06148e7",
+      "target_tree": "33af90b22b4cce86e259d3f304f693dce6137b30",
+      "upstream_url": "https://github.com/LineageOS/android_external_wpa_supplicant_8",
+      "upstream_revision": "refs/heads/lineage-24.0",
+      "applied_head": "dd3b47be62d159778382af2900bca2310a662eef",
+      "applied_base": "4d70ee052a9f65038a24ec7ea2f2bb3f92b17277",
+      "patches": [
+        {
+          "file": "external/wpa_supplicant_8/0001-Supplicant-AIDL-accept-successful-driver-command-replies.patch",
+          "commit": "dd3b47be62d159778382af2900bca2310a662eef",
+          "applied_commit": "dd3b47be62d159778382af2900bca2310a662eef",
+          "subject": "Supplicant AIDL: accept successful driver command replies",
+          "patch_id": "d18dbed016f44a27465ab6130a24fd1eb62059df",
+          "sha256": "2dd4eaf23765ece67d149cc98a3dea554c45c0cb3b708c0960fae94972c8b165"
+        }
+      ],
+      "validation": "PASS: complete patch series replayed on the published upstream revision using a temporary Git index"
     },
     {
       "project": "frameworks/av",
-      "base": "1c5914737a1a89d0c5b3e52e8289019eab3f8cbf",
-      "head": "0ef5bfe3224dee1d95a532b1b7558074486b5b9b",
+      "base": "a4cbc7eac824fcf845a8115d23b76807e94fa8d3",
+      "base_tree": "5b6ab41832c824f348b2efc1d6a5a0b1aafc51e2",
+      "target_tree": "5b99670814156abde3f76bb4f37f45a2d9decde3",
       "upstream_url": "https://github.com/LineageOS/android_frameworks_av",
-      "upstream_branch": "lineage-24.0",
+      "upstream_revision": "refs/heads/lineage-24.0",
+      "applied_head": "2b4fee6cdc232c30e33fe5a554428b33d4d3878f",
+      "applied_base": "1c5914737a1a89d0c5b3e52e8289019eab3f8cbf",
       "patches": [
         {
           "file": "frameworks/av/0001-Revert-Remove-source-code-of-all-the-OMX-software-co.patch",
           "commit": "42493286e51dd8507128bccad2ad5b2056dce4c3",
+          "applied_commit": "d18833f689aef4f1f81d0f54d9851dc30303cafb",
           "subject": "Revert \"Remove source code of all the OMX software codec plugins\"",
           "patch_id": "2b8250b04dcea66a57567e0d79599e4d3d1078c9",
           "sha256": "074f4a802cf3781fcd912de6662f403446609007ea1a38ba69bf305d392c9a32"
@@ -121,6 +158,7 @@
         {
           "file": "frameworks/av/0002-Revert-Disable-building-software-OMX-codecs.patch",
           "commit": "ee9de08d76f5437e21d165ba015e79b60ff68d24",
+          "applied_commit": "9623e2e26bc76bed1349dc1049d476d73d252e6b",
           "subject": "Revert \"Disable building software OMX codecs\"",
           "patch_id": "55c107a8e46a3bbbd0f80336819d719d72f95dc9",
           "sha256": "c5ced89fddbad90aa5d2e749da194e590c7c2241e9de90eeb4a8b10b9ac5b26d"
@@ -128,25 +166,28 @@
         {
           "file": "frameworks/av/0003-omx-suppress-unused-but-set-variable.patch",
           "commit": "0ef5bfe3224dee1d95a532b1b7558074486b5b9b",
+          "applied_commit": "2b4fee6cdc232c30e33fe5a554428b33d4d3878f",
           "subject": "omx: suppress unused-but-set-variable",
           "patch_id": "5974e017daf785e6c7fe1a18233ca2674cc8539e",
           "sha256": "abd85d47cd85349b75aa9085889441aa1cc1739ab130fdac0b15e316b3fd9877"
         }
       ],
-      "base_tree": "df8d7b78dd385311803e0a8892eed47b67455751",
-      "target_tree": "fa4738e3e8f19bac1820a384295649934b79ac41",
-      "validation": "PASS: exact tree replay"
+      "validation": "PASS: complete patch series replayed on the published upstream revision using a temporary Git index"
     },
     {
       "project": "frameworks/base",
-      "base": "48b4df3c577586ef05a3cd7205fa1c0e71504cbd",
-      "head": "9bc2f957e48cb7ac26c9b048d7c34f9febd3f5b7",
+      "base": "a13cf5bff16adc794aabde96c1855f2851fcbd4f",
+      "base_tree": "384586b62e7f263affc7d37ba635675bae23e692",
+      "target_tree": "ceb168c79c3d44bc09cebacbd658f9c4a85fc950",
       "upstream_url": "https://github.com/LineageOS/android_frameworks_base",
-      "upstream_branch": "lineage-24.0",
+      "upstream_revision": "refs/heads/lineage-24.0",
+      "applied_head": "9bc2f957e48cb7ac26c9b048d7c34f9febd3f5b7",
+      "applied_base": "48b4df3c577586ef05a3cd7205fa1c0e71504cbd",
       "patches": [
         {
           "file": "frameworks/base/0001-Disable-fs-verity-as-3.18-doesn-t-support-it.patch",
           "commit": "d48a92ddcbd500317a3c222e21c3ad600f7ee82e",
+          "applied_commit": "d48a92ddcbd500317a3c222e21c3ad600f7ee82e",
           "subject": "Disable fs-verity as 3.18 doesn't support it",
           "patch_id": "bb38bfcd5ef740bef4a6d87d9ccf28d9c7ff441b",
           "sha256": "8f49f7b60d5c1698c149d522dc663ee98fa21f2c7878f77e76a3f057619dd85f"
@@ -154,6 +195,7 @@
         {
           "file": "frameworks/base/0002-Ignore-cgroup-creation-errors.patch",
           "commit": "b58a08265805901258cb269c9ef905c164506c84",
+          "applied_commit": "81ae28d05cfaf1540cc8384d7bf4eed9a628ef46",
           "subject": "Ignore cgroup creation errors",
           "patch_id": "57711f7f8b140c3cfa14a30eb4f0ac8ebf850bac",
           "sha256": "8112c719a8ab46c912996575c36a1d6b5840d818f6045c66120b19c803f6ca28"
@@ -161,6 +203,7 @@
         {
           "file": "frameworks/base/0003-Don-t-use-PATTERNED-style-ripple-effect-by-default.patch",
           "commit": "23ffa2a2b42af02778435384a2c30f6076afdc32",
+          "applied_commit": "3e01db8517ce8a4973def1e5a3a49be781729a5e",
           "subject": "Don't use PATTERNED style ripple effect by default",
           "patch_id": "5a8685c0a96ba76d7e6516d57a562a60678810dc",
           "sha256": "3f8f0946f51cac8e948b4426737a9122d83ca5835aa65fdc627e0dd0ecf2131a"
@@ -168,6 +211,7 @@
         {
           "file": "frameworks/base/0004-Don-t-use-stretch-effect-by-default.patch",
           "commit": "bce87d0a14bbb9a688a1f4a90617a146627ed930",
+          "applied_commit": "11db6ba473ff6416887e11fddd52f704deb83729",
           "subject": "Don't use stretch effect by default",
           "patch_id": "4afa2422e8b6f5951824f1e4772e9a236568d345",
           "sha256": "153e099090dbf75f1139c6d270fa18f8fa311ff46837d4e4dfafb71cfe22b07a"
@@ -175,6 +219,7 @@
         {
           "file": "frameworks/base/0005-batterysaver-add-property-to-disable-night-mode-on-b.patch",
           "commit": "cca4641d0f957aab26936bc67f7a8f6fb000ba0d",
+          "applied_commit": "e6936d099de0430f4007d184ce7fce6f28e66d34",
           "subject": "batterysaver: add property to disable night mode on battery saver",
           "patch_id": "9a2ea4353e4bd19e8450c29b6bc1e265713ec1c0",
           "sha256": "c02e96615584a7fd32940a03879a61165d49f1a9cd474cd854cafc2168ad9253"
@@ -182,6 +227,7 @@
         {
           "file": "frameworks/base/0006-hwui-return-to-ashmem.patch",
           "commit": "afb9591a389fe8f839cfa7f494ab78205b80c8ad",
+          "applied_commit": "0be0c4f683289ac498414f3d17c164bba0fa79f5",
           "subject": "hwui: return to ashmem",
           "patch_id": "6f7ce65f3fcdd7b9e0597f956b68bb4f01583570",
           "sha256": "ce42d11afa10f10da788952fbe3c428c571448111c2cbc23a676a60813d89fe9"
@@ -189,6 +235,7 @@
         {
           "file": "frameworks/base/0007-am-do-not-protect-cached-processes-from-proactive-ki.patch",
           "commit": "9be8254df40794a3e9397aec86e73237401d5601",
+          "applied_commit": "9be8254df40794a3e9397aec86e73237401d5601",
           "subject": "am: do not protect cached processes from proactive  killing on low ram targets",
           "patch_id": "17f2eacc58ba4a571cffd7856e4d3565d8ecb79b",
           "sha256": "7e6a20109d66f310a8f9ab45ea575c7075a72791306f41d1d384b40d75016a9a"
@@ -196,6 +243,7 @@
         {
           "file": "frameworks/base/0008-Not-all-kernel-support-splicing-pipes-or-is-it-socke.patch",
           "commit": "a4c12d865fa0b47ae2355788bc9aaaed21c8003a",
+          "applied_commit": "5d0a1eb56821e4cfc340c03df7ba52ae6ec0e6ac",
           "subject": "Not all kernel support splicing pipes (or is it sockets?), so gracefully fallback to dumb userspace copy when splice() fails",
           "patch_id": "53454cd03f2e307d71e843743ba1941b0c2595da",
           "sha256": "1279a67989e0ddb7f9a7474a98d8194f1816a95df88e678ba6d763b81b779cc7"
@@ -203,6 +251,7 @@
         {
           "file": "frameworks/base/0009-allow-microG-on-user-build.patch",
           "commit": "fa0aeedc0a2b6a260339ab1426c9a92960928f91",
+          "applied_commit": "fa0aeedc0a2b6a260339ab1426c9a92960928f91",
           "subject": "allow microG on user build",
           "patch_id": "c4c1811c0a06f7dd6b081b01a0df67e84a60f9fa",
           "sha256": "70436d29a2a3cadc431a3de7e745ae2c2c797e10f276e3c79802e2fb661c2a0a"
@@ -210,6 +259,7 @@
         {
           "file": "frameworks/base/0010-SystemUI-Forward-port-HD-wifi-calling-statusbar-icon.patch",
           "commit": "bcf6e0001139be01415d80301ddfcd01854b4e72",
+          "applied_commit": "bcf6e0001139be01415d80301ddfcd01854b4e72",
           "subject": "SystemUI: Forward port 'HD & wifi calling statusbar icons'",
           "patch_id": "a1913de48542b4d41af9067203a5584367cca01a",
           "sha256": "028a9d0ed8a0b04f70ea770023f3a56e97ed9a1b034069548dd8dc8c7f60a643"
@@ -217,6 +267,7 @@
         {
           "file": "frameworks/base/0011-SystemUI-restore-roaming-icon-make-HD-a-separate-ico.patch",
           "commit": "7ed0b5269f584be215b84fe68baaef7043dd7934",
+          "applied_commit": "7ed0b5269f584be215b84fe68baaef7043dd7934",
           "subject": "SystemUI: restore roaming icon, make HD a separate icon",
           "patch_id": "45053129c8b8945e80e735d5a9dccdd6a38fb1c8",
           "sha256": "1ddae267a0333fc3593cd6700e7fb47fbbabb9c66c47ea472d1ead660533e25d"
@@ -224,6 +275,7 @@
         {
           "file": "frameworks/base/0012-SystemUI-convert-HD-icon-to-VoLTE.patch",
           "commit": "f6b8e816bce8c7878524edd4b76521eb9ee16638",
+          "applied_commit": "f6b8e816bce8c7878524edd4b76521eb9ee16638",
           "subject": "SystemUI: convert HD icon to VoLTE",
           "patch_id": "54b730e907d528796307f8ca55584982d0ed8131",
           "sha256": "5f8a9aa0aca95a66694640ce55a4df2494bd4c7c24d639d46872dd992dde31c3"
@@ -231,6 +283,7 @@
         {
           "file": "frameworks/base/0013-Revert-Remove-android.frameworks.schedulerservice.patch",
           "commit": "afe52d7e75a22f0a010a40b22a86ecbaeacfd34f",
+          "applied_commit": "afe52d7e75a22f0a010a40b22a86ecbaeacfd34f",
           "subject": "Revert \"Remove android.frameworks.schedulerservice\"",
           "patch_id": "98ad2a63c5131a4a375d2bd8103b88ac22a999ec",
           "sha256": "22479e44e67cc8e2386529b49d42f439738394f4ece2fed02489db81b15da3f0"
@@ -238,6 +291,7 @@
         {
           "file": "frameworks/base/0014-aconfig-Fall-back-when-new-storage-is-incomplete.patch",
           "commit": "8c66550dfe8898444c3e5dca5a0854faf1512d37",
+          "applied_commit": "8c66550dfe8898444c3e5dca5a0854faf1512d37",
           "subject": "aconfig: Fall back when new storage is incomplete",
           "patch_id": "143e3f7cfee04ee0b0e19869b4a99d1de7a0e0a9",
           "sha256": "4358e77df012ea70dd3fb016409930e5e1970af51ac35a641102ed73b1cec7d9"
@@ -245,6 +299,7 @@
         {
           "file": "frameworks/base/0015-SystemUI-Use-Android-17-Kairos-state-conversion.patch",
           "commit": "f0a6c0e5be843efe383b75f37de46e99b82a6129",
+          "applied_commit": "f0a6c0e5be843efe383b75f37de46e99b82a6129",
           "subject": "SystemUI: Use Android 17 Kairos state conversion for IMS visibility",
           "patch_id": "97d0a625de2ea1fea0f00450225eeb2473d16941",
           "sha256": "47a20cc1c1eea42c793142a029526bfcb13e3616a4caf0e9b00ffc71b558d808"
@@ -252,44 +307,49 @@
         {
           "file": "frameworks/base/0016-SystemUI-Update-IMS-coroutine-imports-for-Android-17.patch",
           "commit": "9bc2f957e48cb7ac26c9b048d7c34f9febd3f5b7",
+          "applied_commit": "9bc2f957e48cb7ac26c9b048d7c34f9febd3f5b7",
           "subject": "SystemUI: Update IMS coroutine imports for Android 17",
           "patch_id": "365c114b67a5d21512aa5137016684015ab626c5",
           "sha256": "4a0b38a07fd34a6b57035c9531bf36899ab004cbb236d6469dfb0accb18738c1"
         }
       ],
-      "base_tree": "07bd13aa364ff1eb8a68d4e5b262301ffbd64c78",
-      "target_tree": "6b8e8ad62bcff0f4eff87c2008689587e12b59b9",
-      "validation": "PASS: exact tree replay"
+      "validation": "PASS: complete patch series replayed on the published upstream revision using a temporary Git index"
     },
     {
       "project": "frameworks/hardware/interfaces",
       "base": "f80da5a738798ed94d061f79ebe78edf26391424",
-      "head": "02382ee778ec96902c7d15e36a588c5a35fdd0a8",
-      "upstream_url": "https://android.googlesource.com/platform/frameworks/hardware/interfaces",
-      "upstream_branch": "lineage-24.0",
+      "base_tree": "a1adc1c6ff9ae3083944788550ad5401fe1db279",
+      "target_tree": "655c2334b3ccdf1da22dab1801b3b912eae78a83",
+      "upstream_url": "https://github.com/LineageOS/android_frameworks_hardware_interfaces",
+      "upstream_revision": "refs/heads/lineage-24.0",
+      "applied_head": "e66184252105c7193f6f4e5ba9cf993c410c6523",
+      "applied_base": "f80da5a738798ed94d061f79ebe78edf26391424",
       "patches": [
         {
           "file": "frameworks/hardware/interfaces/0001-Revert-Remove-android.frameworks.schedulerservice.patch",
           "commit": "02382ee778ec96902c7d15e36a588c5a35fdd0a8",
+          "applied_commit": "e66184252105c7193f6f4e5ba9cf993c410c6523",
           "subject": "Revert \"Remove android.frameworks.schedulerservice\"",
           "patch_id": "8d545b7c5229a420486306bcccea3aad84fa0aa2",
           "sha256": "1c9447065ae4037b17a72f547d8befa8e4f997ad198eed56a6fce07cba4f8cad"
         }
       ],
-      "base_tree": "a1adc1c6ff9ae3083944788550ad5401fe1db279",
-      "target_tree": "655c2334b3ccdf1da22dab1801b3b912eae78a83",
-      "validation": "PASS: exact tree replay"
+      "validation": "PASS: complete patch series replayed on the published upstream revision using a temporary Git index"
     },
     {
       "project": "frameworks/native",
-      "base": "a96adf2c6e62dbb22299cd83bbb9ea4bc569e985",
-      "head": "cb8961616b8d0ac7afea44627d93015ea0ebb4fb",
+      "base": "2366c0f273df2d37a667e96c1c267d3459bf4568",
+      "base_tree": "5da3b69c0bb45b512bbb768e113ee77486ed83eb",
+      "target_tree": "37b1036048898fdcf1631ed8e74d5f655e45e620",
       "upstream_url": "https://github.com/LineageOS/android_frameworks_native",
-      "upstream_branch": "lineage-24.0",
+      "upstream_revision": "refs/heads/lineage-24.0",
+      "applied_head": "cb8961616b8d0ac7afea44627d93015ea0ebb4fb",
+      "applied_base": "a96adf2c6e62dbb22299cd83bbb9ea4bc569e985",
       "patches": [
         {
           "file": "frameworks/native/0001-Revert-Delete-genTextures-and-deleteTextures-from-Re.patch",
           "commit": "879e97da133ae3105826bccad1b413e5b68467b0",
+          "applied_commit": "879e97da133ae3105826bccad1b413e5b68467b0",
           "subject": "Revert \"Delete genTextures and deleteTextures from  RenderEngine\"",
           "patch_id": "e0216367d1daadc5d2ea161f6d1831f6b9eeec75",
           "sha256": "68148106fae8cfebdb9a93731a84f46c422f8e597b861fb5b8ceffbce7297dae"
@@ -297,6 +357,7 @@
         {
           "file": "frameworks/native/0002-Revert-Remove-useFramebufferCache-parameter-in-drawL.patch",
           "commit": "a3d8a84ef85878e8ca58f21f1a811254b5f323e9",
+          "applied_commit": "a3d8a84ef85878e8ca58f21f1a811254b5f323e9",
           "subject": "Revert \"Remove useFramebufferCache parameter in  drawLayers()\" and fix new code",
           "patch_id": "4a2fa104c111a2c3bfc7b6562142e888dafc5ec9",
           "sha256": "79bcde300f29ba91195fd720dc1b87276b2f898bf51b38bf8839f4cca00d3ab8"
@@ -304,6 +365,7 @@
         {
           "file": "frameworks/native/0003-Forward-port-GLES-Render-Engine-to-16-QPR2.patch",
           "commit": "2f4bb99f9591360ea882b06a379a5acd08c7f2fc",
+          "applied_commit": "2f4bb99f9591360ea882b06a379a5acd08c7f2fc",
           "subject": "Forward-port GLES Render Engine to 16 QPR2",
           "patch_id": "95d0e65fdd5f8d288bdbfd358060276c2d23e599",
           "sha256": "1550b18c2e534d4aac560fa76bec36a910b6faa9a5f0cdd2cd3823172006f1bf"
@@ -311,6 +373,7 @@
         {
           "file": "frameworks/native/0004-renderengine-gles-unconditionally-skip-PostRenderCle.patch",
           "commit": "aaa6951e0c955ea5e60b5c70a34043cf21b35d76",
+          "applied_commit": "aaa6951e0c955ea5e60b5c70a34043cf21b35d76",
           "subject": "renderengine: gles: unconditionally skip PostRenderCleanup",
           "patch_id": "ac1344a4ca0001c69566c024224e79b29f421a76",
           "sha256": "26b5f2144965ec08f7556a436da4b1f7dc1bd3bf4e7930466cd7014517f0eb80"
@@ -318,6 +381,7 @@
         {
           "file": "frameworks/native/0005-renderengine-gles-Fix-QPR2-build-errors.patch",
           "commit": "0baead9293b0b55235c6ab5bc0ed73fcd9687a6f",
+          "applied_commit": "0baead9293b0b55235c6ab5bc0ed73fcd9687a6f",
           "subject": "renderengine: gles: Fix QPR2 build errors",
           "patch_id": "1a7321601d5477e8bb1964f2ef624c22d2a76ce1",
           "sha256": "649ddb837eaca8186074dcc385477e37a8c4cc998db273d250a028cdb43a6e01"
@@ -325,6 +389,7 @@
         {
           "file": "frameworks/native/0006-surfaceflinger-remove-display_intf_headers-dependenc.patch",
           "commit": "8e66f2a8a041e414c822956e7065f87b413b4528",
+          "applied_commit": "8e66f2a8a041e414c822956e7065f87b413b4528",
           "subject": "surfaceflinger: remove display_intf_headers dependency",
           "patch_id": "6ecf29e092b9a9a1abda48814526fbe3b3806ae0",
           "sha256": "2ad6e7c8bdc1c5366f4294201f3340964e062d80c465b999eb2d8393ee08cbc2"
@@ -332,6 +397,7 @@
         {
           "file": "frameworks/native/0007-libbinder-make-threadpool-shrinking-non-fatal.patch",
           "commit": "0a9e2534f471dbd2f8174cfcdd33965118658ad4",
+          "applied_commit": "0a9e2534f471dbd2f8174cfcdd33965118658ad4",
           "subject": "libbinder: make threadpool shrinking non-fatal",
           "patch_id": "93836732b5607eb426d7c27d73446f50feed9449",
           "sha256": "2cf6fa4b35863b4ba5a3ab586ebeb940d4ba144cb500e7bfa4a9a540b6ea5eff"
@@ -339,6 +405,7 @@
         {
           "file": "frameworks/native/0008-renderengine-compilation-fixes-for-16-QPR1.patch",
           "commit": "ef4f92405ef6d23d0d54c37a52940b8e1b97802c",
+          "applied_commit": "ef4f92405ef6d23d0d54c37a52940b8e1b97802c",
           "subject": "renderengine: compilation fixes for 16 QPR1",
           "patch_id": "0c47e00202857cc070128a7e879c1c53029484be",
           "sha256": "d44f47b0fb0f81acc1845ef31cb1770ef3a935dd9d044bd9cd62e103c49038bd"
@@ -346,6 +413,7 @@
         {
           "file": "frameworks/native/0009-SF-Bring-back-support-for-disabling-backpressure-pro.patch",
           "commit": "bd331012a23ea6ebd8759502af108a936f2072b2",
+          "applied_commit": "bd331012a23ea6ebd8759502af108a936f2072b2",
           "subject": "SF: Bring back support for disabling backpressure propagation",
           "patch_id": "8f9f98ab766a1307b91573b090960c5cc902cdd6",
           "sha256": "54359e800bdc84f2654660b6060b8528cd2f4e094810b9c86630a6a10e2d36e2"
@@ -353,6 +421,7 @@
         {
           "file": "frameworks/native/0010-Revert-Remove-android.frameworks.schedulerservice.patch",
           "commit": "9642218d67420ebef4a05f2ab49997d3462e1d6b",
+          "applied_commit": "9642218d67420ebef4a05f2ab49997d3462e1d6b",
           "subject": "Revert \"Remove android.frameworks.schedulerservice\"",
           "patch_id": "d4fbfbe6aeb5917e22b50cb52df40a393e67a816",
           "sha256": "8b27593091a1b6f766d22b5040c4075f0cf1b6d910a5fd78a9424d18d6c2b86f"
@@ -360,6 +429,7 @@
         {
           "file": "frameworks/native/0011-sensorservice-allow-clients-without-Binder-freeze-notifications.patch",
           "commit": "f28952474c8865ada7defdf3c469beb1d4511134",
+          "applied_commit": "f28952474c8865ada7defdf3c469beb1d4511134",
           "subject": "sensorservice: allow clients without Binder freeze notifications",
           "patch_id": "bda626a3930148a5768718604fad855f53087a1e",
           "sha256": "f1261fd33e8ef1b7ccfc6eb75099f3e3dc57be62445d85d3dbe75cd0aa9d6ce1"
@@ -367,6 +437,7 @@
         {
           "file": "frameworks/native/0012-vulkan-use-Vulkan-1.0-for-basic-surface-format-queries.patch",
           "commit": "a70ac692d9f09f9dfd61b0cf6bd0d63373cd9012",
+          "applied_commit": "a70ac692d9f09f9dfd61b0cf6bd0d63373cd9012",
           "subject": "vulkan: use Vulkan 1.0 for basic surface format queries",
           "patch_id": "cd8e6438364ec7ce04ba6edc28d8437fb0ee33f4",
           "sha256": "5823332a24490325b4df4c88298b3c8db4c1e4f662d32a24eb3ec5e4c2f26268"
@@ -374,44 +445,49 @@
         {
           "file": "frameworks/native/0013-vulkan-handle-missing-optional-driver-queries-and-memory-binding.patch",
           "commit": "cb8961616b8d0ac7afea44627d93015ea0ebb4fb",
+          "applied_commit": "cb8961616b8d0ac7afea44627d93015ea0ebb4fb",
           "subject": "vulkan: handle missing optional driver queries and memory binding",
           "patch_id": "dc86ce9a2077590ab00f5655ef385d362352ca84",
           "sha256": "6cb9d7c8ebe2ffb7478dab94fa89058c833dc26ece088fc61efa4b8863114a95"
         }
       ],
-      "base_tree": "524b3c3c7e297a20474e8cece67c44b24c2d5678",
-      "target_tree": "46b5987b15aa5b62373f32525cadfffa98f10dfd",
-      "validation": "PASS: exact tree replay of all 13 patches; new patch whitespace checks; original 24 surface-query cases and 208 optional-dispatch cases plus 7 enumeration fault cases pass (follow-up tests use ASan/UBSan). Android library build and runtime game retest pending user build."
+      "validation": "PASS: complete patch series replayed on the published upstream revision using a temporary Git index"
     },
     {
       "project": "hardware/broadcom/wlan",
-      "base": "64ffcd8e40ffc4c4b04a131ee401d0a96222097a",
-      "head": "d36acf1dc910d5e8b1efbac753b1ef07925b5541",
+      "base": "d466962ee98f17d4ea1762aff2cb16a5d0f28006",
+      "base_tree": "270b119712ca5d40adb30b61e3ec35d2ba68c978",
+      "target_tree": "20b0550371ffeaf59dd06a1521e656dedf569fd9",
       "upstream_url": "https://github.com/LineageOS/android_hardware_broadcom_wlan",
-      "upstream_branch": "lineage-24.0",
+      "upstream_revision": "refs/heads/lineage-24.0",
+      "applied_head": "cc3e059a0d7783944a70bf49ed428e85104acf0e",
+      "applied_base": "64ffcd8e40ffc4c4b04a131ee401d0a96222097a",
       "patches": [
         {
           "file": "hardware/broadcom/wlan/0001-HACK-wifi_hal-avoid-CFI-crash-when-wifi-is-turning-o.patch",
           "commit": "d36acf1dc910d5e8b1efbac753b1ef07925b5541",
+          "applied_commit": "cc3e059a0d7783944a70bf49ed428e85104acf0e",
           "subject": "HACK: wifi_hal: avoid CFI crash when wifi is turning off",
           "patch_id": "071591e5586d79d1b4010c4f39a0271145ae3bb7",
           "sha256": "9ca4a7682f0500c2eea52ffeed7d4d3a24387a1e19ebb3941ab9fe22dfd7fb5c"
         }
       ],
-      "base_tree": "b661e86581f946307aa1cf70a15777dbbb46f910",
-      "target_tree": "f45ee69eea309301c83816b7bd30d7c62406b6f2",
-      "validation": "PASS: exact tree replay"
+      "validation": "PASS: complete patch series replayed on the published upstream revision using a temporary Git index"
     },
     {
       "project": "hardware/interfaces",
       "base": "a0221f11248a924532444fc7de85d41998b9fe1e",
-      "head": "9698e880f738fb1f3c11cf4508e313e039738148",
+      "base_tree": "aec4c2c8592d096ca8fc31d4853cd43794364afe",
+      "target_tree": "93e1b94043cebdd2390392b66da2ada9e9c23062",
       "upstream_url": "https://github.com/LineageOS/android_hardware_interfaces",
-      "upstream_branch": "lineage-24.0",
+      "upstream_revision": "refs/heads/lineage-24.0",
+      "applied_head": "9698e880f738fb1f3c11cf4508e313e039738148",
+      "applied_base": "a0221f11248a924532444fc7de85d41998b9fe1e",
       "patches": [
         {
           "file": "hardware/interfaces/0001-universal8890-common-Patch-wifi_hal.h-until-libwifi-hal-wrapper-works-properly.patch",
           "commit": "9848223cca35c61575dfc534b50e217e07a45047",
+          "applied_commit": "337170f75f8c19ef7224a28a48876ad80f5bbd0a",
           "subject": "universal8890-common: Patch wifi_hal.h until libwifi-hal-wrapper works properly",
           "patch_id": "e31310c827d4db51dc3aee551171dc50587f0ba2",
           "sha256": "4fc270445bf1f43fc4fcd8c5920298b7a735694271cfa41b032dcc940637f78f"
@@ -419,6 +495,7 @@
         {
           "file": "hardware/interfaces/0002-radio-Fix-linker-errors-for-legacy-vendor-bin-hw-rild.patch",
           "commit": "0c0bd86095bd8fc378e1c4ec0fe74d4861b953c5",
+          "applied_commit": "29d6279ce5130673143f077e455588dd7036942f",
           "subject": "radio: Fix linker errors for legacy /vendor/bin/hw/rild",
           "patch_id": "aac8c8a79de44af14ff43c32c1dcafe9d11a1978",
           "sha256": "f7449d1c7fc3f225e96eb5345eda6f5eed8e02500fc71a02790eabc3fc61db70"
@@ -426,44 +503,49 @@
         {
           "file": "hardware/interfaces/0003-health-allow-userspace-power-supply-event-filtering.patch",
           "commit": "9698e880f738fb1f3c11cf4508e313e039738148",
+          "applied_commit": "9698e880f738fb1f3c11cf4508e313e039738148",
           "subject": "health: allow userspace power-supply event filtering",
           "patch_id": "11b259d3ef6a4009afb2498621b8e3ea7895f169",
           "sha256": "cbe88fa91e6fc3640d78a8411dd683d5a8bbba711e3a7cec928eee29a542b80b"
         }
       ],
-      "base_tree": "aec4c2c8592d096ca8fc31d4853cd43794364afe",
-      "target_tree": "93e1b94043cebdd2390392b66da2ada9e9c23062",
-      "validation": "Source diff checked; compilation deferred to user."
+      "validation": "PASS: complete patch series replayed on the published upstream revision using a temporary Git index"
     },
     {
       "project": "hardware/libhardware",
       "base": "d7f13275b6a210f56110b46609a2e83b2feccd99",
-      "head": "4b2787eaa8f3a37f8e832ddffd6846edabc96c68",
+      "base_tree": "df33ef9ab6e8028a8a2839b129f535c07b06f44b",
+      "target_tree": "8c256044bb4f958894f2f3c6b3687f4d4a5a956b",
       "upstream_url": "https://github.com/LineageOS/android_hardware_libhardware",
-      "upstream_branch": "lineage-24.0",
+      "upstream_revision": "refs/heads/lineage-24.0",
+      "applied_head": "c26419e99353c88548ad9ce6cde0b0aae4694faf",
+      "applied_base": "d7f13275b6a210f56110b46609a2e83b2feccd99",
       "patches": [
         {
           "file": "hardware/libhardware/0001-hardware-libhw-Add-display_defs.h-to-declare-custom-.patch",
           "commit": "4b2787eaa8f3a37f8e832ddffd6846edabc96c68",
+          "applied_commit": "c26419e99353c88548ad9ce6cde0b0aae4694faf",
           "subject": "hardware/libhw: Add display_defs.h to declare custom enums/flags",
           "patch_id": "40c1e10a7f8bcfcaf669d1e34ddadc31ee9288b6",
           "sha256": "fe5e5af2e99f7a73d9f30d74a2bb8e87c6faed536f7654c02e0c3c4113297769"
         }
       ],
-      "base_tree": "df33ef9ab6e8028a8a2839b129f535c07b06f44b",
-      "target_tree": "8c256044bb4f958894f2f3c6b3687f4d4a5a956b",
-      "validation": "PASS: exact tree replay"
+      "validation": "PASS: complete patch series replayed on the published upstream revision using a temporary Git index"
     },
     {
       "project": "hardware/qcom-caf/common",
-      "base": "4c13a7e651086fc4332a609cff64d2af3d4e60fd",
-      "head": "d9a166a71dfd969f7a089a21c9a1cc0b29a085f9",
+      "base": "9ef87ff96333c013cd9376e43477685397e926f6",
+      "base_tree": "13dc4d3d8b83005c909830e5d435a5eaa813f4f9",
+      "target_tree": "8d25e73c6d8871de6835269f122814ab83572e3f",
       "upstream_url": "https://github.com/LineageOS/android_hardware_qcom-caf_common",
-      "upstream_branch": "lineage-24.0",
+      "upstream_revision": "refs/heads/lineage-24.0",
+      "applied_head": "d9a166a71dfd969f7a089a21c9a1cc0b29a085f9",
+      "applied_base": "4c13a7e651086fc4332a609cff64d2af3d4e60fd",
       "patches": [
         {
           "file": "hardware/qcom-caf/common/0001-Revert-QCOM-RIP-pre-UM-families.patch",
           "commit": "7a2156d54337e95a66a30e5b1f0f7f00a00f87a4",
+          "applied_commit": "7a2156d54337e95a66a30e5b1f0f7f00a00f87a4",
           "subject": "Revert \"QCOM: RIP pre-UM families\"",
           "patch_id": "2ff6e6dc7c98227e7005c7bffd5c7f12a00dc47a",
           "sha256": "c66b8168a9ec68d7ae566fc5782d5da8816d353c0df6da1643003b1b8627a493"
@@ -471,33 +553,313 @@
         {
           "file": "hardware/qcom-caf/common/0002-QCOM-Bring-back-legacy-platform-definitions.patch",
           "commit": "d9a166a71dfd969f7a089a21c9a1cc0b29a085f9",
+          "applied_commit": "d9a166a71dfd969f7a089a21c9a1cc0b29a085f9",
           "subject": "QCOM: Bring back legacy platform definitions",
           "patch_id": "4117a01983ca8612e99711f0118ff897982ace78",
           "sha256": "71f45d2c3ab0dd9b68a74c9522e07829b11a950166f139c56915955134b51c9a"
         }
       ],
-      "base_tree": "5ec16979580c0dbe6e1117854e083b1e7a68f235",
-      "target_tree": "ee52239a71d952512bcab87555f434081887b35b",
-      "validation": "PASS: exact tree replay"
+      "validation": "PASS: complete patch series replayed on the published upstream revision using a temporary Git index"
     },
     {
       "project": "hardware/ril",
       "base": "35d736e2410f8b49e3b6f3a5649dc9e9d24ccd3c",
-      "head": "02f6026d62a3b4cffd9e3d74fbc0a9dca2574cfa",
+      "base_tree": "fd290e7a4c11c04092a10c887aa4c5ddcc6fa470",
+      "target_tree": "86871dbc9f33e991217323b081e08df99eb1219a",
       "upstream_url": "https://android.googlesource.com/platform/hardware/ril",
-      "upstream_branch": "lineage-24.0",
+      "upstream_revision": "refs/tags/android-17.0.0_r1",
+      "applied_head": "0b91a41ccac72d243d2ee6fd52c6edee1cd63a59",
+      "applied_base": "35d736e2410f8b49e3b6f3a5649dc9e9d24ccd3c",
       "patches": [
         {
           "file": "hardware/ril/0001-libril-Restore-support-for-RIL-v6-v8-and-v9-stacks.patch",
           "commit": "02f6026d62a3b4cffd9e3d74fbc0a9dca2574cfa",
+          "applied_commit": "0b91a41ccac72d243d2ee6fd52c6edee1cd63a59",
           "subject": "libril: Restore support for RIL v6, v8 and v9 stacks",
           "patch_id": "3b5f462391844a0bfa620dd3854a19ea47086d63",
           "sha256": "4c876a4cf4c9a7dc8de02f9a2c953d5aa031bd9c834706e17d1716f8b5724ef2"
         }
       ],
-      "base_tree": "fd290e7a4c11c04092a10c887aa4c5ddcc6fa470",
-      "target_tree": "86871dbc9f33e991217323b081e08df99eb1219a",
-      "validation": "PASS: exact tree replay"
+      "validation": "PASS: complete patch series replayed on the published upstream revision using a temporary Git index"
+    },
+    {
+      "project": "packages/modules/Connectivity",
+      "base": "7c04d866538e6f689823b769fb5c1e614ca0e295",
+      "base_tree": "4e2d6c2239517523197b69022f0d12c316e5d55e",
+      "target_tree": "9aa10cac8f0af526af94dfd9dcb641a3063fb2d3",
+      "upstream_url": "https://github.com/LineageOS/android_packages_modules_Connectivity",
+      "upstream_revision": "refs/heads/lineage-24.0",
+      "applied_head": "88110bc860ca14bcf3a7cc31ca1b72853cb8f822",
+      "applied_base": "7c04d866538e6f689823b769fb5c1e614ca0e295",
+      "patches": [
+        {
+          "file": "packages/modules/Connectivity/0001-Do-not-require-BTF-on-pre-5.15.patch",
+          "commit": "bf7c23ac4c4f893188516fb129f67f65b259efb7",
+          "applied_commit": "bf7c23ac4c4f893188516fb129f67f65b259efb7",
+          "subject": "Do not require BTF on pre-5.15",
+          "patch_id": "b8849bc9666f257a64555bf5d14c19c60bdc4e4a",
+          "sha256": "154bfabc45a35e16d9c1d5c393361f34ecde1a6e4b8cd23880aa976a085920bd"
+        },
+        {
+          "file": "packages/modules/Connectivity/0002-bpf-Honor-explicit-backport-capabilities.patch",
+          "commit": "6c0058e22b9614c4789c5ff7caf5dd799d5ca555",
+          "applied_commit": "6c0058e22b9614c4789c5ff7caf5dd799d5ca555",
+          "subject": "bpf: Honor explicit backport capabilities over platform minimums",
+          "patch_id": "1b0f748631f543a986303f950f9366cf48fe9029",
+          "sha256": "7ecf7fa05a138c7579890eeb7a858a679d156afa0945708cbc31d4bc0786de62"
+        },
+        {
+          "file": "packages/modules/Connectivity/0003-bpf-Retain-5.4-programs-on-Android-17.patch",
+          "commit": "0f06a7752a62cd8f83cdc6c1090f75dbd5073552",
+          "applied_commit": "0f06a7752a62cd8f83cdc6c1090f75dbd5073552",
+          "subject": "bpf: Retain 5.4 traffic-accounting programs on Android 17",
+          "patch_id": "577261e2ccbb199ec4dbc209096ae00f4c062995",
+          "sha256": "8130f8be28caddaf36ebdac5b10c8ef8dd50853c2136b14849e097adbe2980cc"
+        },
+        {
+          "file": "packages/modules/Connectivity/0004-Connectivity-Gate-event-consumers-on-BPF-capabilities.patch",
+          "commit": "88110bc860ca14bcf3a7cc31ca1b72853cb8f822",
+          "applied_commit": "88110bc860ca14bcf3a7cc31ca1b72853cb8f822",
+          "subject": "Connectivity: Gate new event consumers on loaded BPF capabilities",
+          "patch_id": "1fc6cfd392b42c74c1d18415b88262916a97ff3e",
+          "sha256": "f7dfb6752c1c04a2f15848ecdcf66e7046c3e3987a8f9c61ab5c26e13cfd3014"
+        }
+      ],
+      "validation": "PASS: complete patch series replayed on the published upstream revision using a temporary Git index"
+    },
+    {
+      "project": "packages/modules/Nfc",
+      "base": "d242f590ed98cad862fb88b063bb91b58e2a2266",
+      "base_tree": "8c3ee129daaceb74d51ac6373e5b0a346659975d",
+      "target_tree": "9d9a11935ea9c14ab89ed87e998a60aa426c4f67",
+      "upstream_url": "https://github.com/LineageOS/android_packages_modules_Nfc",
+      "upstream_revision": "refs/heads/lineage-24.0",
+      "applied_head": "deb71fb00d5ff849139ab874de99c3d19d4de624",
+      "applied_base": "51754af96e392ad895e4a37762c1e55ba209787e",
+      "patches": [
+        {
+          "file": "packages/modules/Nfc/0001-Nfc-restore-screen-gated-polling-on-NCI-1.x-controllers.patch",
+          "commit": "1ab38ce4c4860ad6ac0d5085b14f086690d3b3be",
+          "applied_commit": "1ab38ce4c4860ad6ac0d5085b14f086690d3b3be",
+          "subject": "Nfc: restore screen-gated polling on NCI 1.x controllers",
+          "patch_id": "3c46b28f08f8cb62d04f5298828b1c9263b62c7d",
+          "sha256": "7ae15079cf0bc1bae56737e9f4f3b8689e8348cb8b5c3be022682a5bf23cf4e9"
+        },
+        {
+          "file": "packages/modules/Nfc/0002-Nfc-abort-polling-transactions-when-the-controller-stops-responding.patch",
+          "commit": "deb71fb00d5ff849139ab874de99c3d19d4de624",
+          "applied_commit": "deb71fb00d5ff849139ab874de99c3d19d4de624",
+          "subject": "Nfc: abort polling transactions when the controller stops responding",
+          "patch_id": "8c75ec61a05fe1377be960be78eb3a53d04be867",
+          "sha256": "e057d9f1cfb15b6de6fe66cd28aa16e60878590aa75a67eedee66725196bc092"
+        }
+      ],
+      "validation": "PASS: complete patch series replayed on the published upstream revision using a temporary Git index"
+    },
+    {
+      "project": "system/core",
+      "base": "65d661b1a536701e8b118be4e9728d7b5ca727c9",
+      "base_tree": "6fa7b04988888f4e9f91a14b9de8019db08850dc",
+      "target_tree": "ce11ac465e23f395f0d8f8a0c3ad27ebe860effa",
+      "upstream_url": "https://github.com/LineageOS/android_system_core",
+      "upstream_revision": "refs/heads/lineage-24.0",
+      "applied_head": "2dfebb448d99848391734106d546ed1f22ce1aaf",
+      "applied_base": "65d661b1a536701e8b118be4e9728d7b5ca727c9",
+      "patches": [
+        {
+          "file": "system/core/0001-Fix-support-for-devices-without-cgroupv2-support.patch",
+          "commit": "2328d4db60c166c8ab6224a5b930c5c78e100949",
+          "applied_commit": "e0e49421456bae686e63fad6a1133dc9eec7b3d8",
+          "subject": "Fix support for devices without cgroupv2 support",
+          "patch_id": "aeb1589d2a3be51909cf01940d9a3ebc65d414be",
+          "sha256": "3d92a63390a35dd5a8d6d20d59aa2eb5bf802a02a761e5710747d04fc0ea3b80"
+        },
+        {
+          "file": "system/core/0002-Revert-libprocessgroup-CgroupSetup-should-fail-if-a-.patch",
+          "commit": "fffb3f420f5615e59d93279b5a2d1ceb52324a89",
+          "applied_commit": "ef62c496c7afe20b2421884678f39137f3087a88",
+          "subject": "Revert \"libprocessgroup: CgroupSetup should fail if a required controller fails to mount\"",
+          "patch_id": "ab163a60d30b4c19d3d3043e64e7fbb2cac42857",
+          "sha256": "76e6248692b7a1fa5f0c78684bcfa37a753b574ec5b969dd09e6602e945393a1"
+        },
+        {
+          "file": "system/core/0003-Camera-Add-feature-extensions.patch",
+          "commit": "4c64d0b4bd05a8342edd424a216fb729044c8f76",
+          "applied_commit": "2dfebb448d99848391734106d546ed1f22ce1aaf",
+          "subject": "Camera: Add feature extensions",
+          "patch_id": "14320c82cd4654cd99c2c35fe8f77b03c0a686df",
+          "sha256": "e0fd312e64c00606ff9930a9538afc29a938a54a9218acc273cb30e8987f8e7f"
+        }
+      ],
+      "validation": "PASS: complete patch series replayed on the published upstream revision using a temporary Git index"
+    },
+    {
+      "project": "system/libhidl",
+      "base": "061055fc4dad78e5d25a77d9217001794656f16b",
+      "base_tree": "f57b82cf0599f5e462f5ca2808e84f45547ebb3a",
+      "target_tree": "59d019f30151892180ee8b6190dd95b1bc318034",
+      "upstream_url": "https://android.googlesource.com/platform/system/libhidl",
+      "upstream_revision": "refs/tags/android-17.0.0_r1",
+      "applied_head": "64ca0dfd27e537e1a229a8e7e4ba4c835fd808b2",
+      "applied_base": "061055fc4dad78e5d25a77d9217001794656f16b",
+      "patches": [
+        {
+          "file": "system/libhidl/0001-Revert-delete-gBn-sConstructorMap.patch",
+          "commit": "244884e2eec8ff0dbb41096c97c72a442cfbc217",
+          "applied_commit": "64ca0dfd27e537e1a229a8e7e4ba4c835fd808b2",
+          "subject": "Revert \"delete gBn/sConstructorMap\"",
+          "patch_id": "7e2150d1d3d35c313b57e9da38b8f131fa5cfd81",
+          "sha256": "43f6d5caa7e01ab2d0a1246cd7aa77c33b48879aec07d61a5d0a09ee4caf8cc6"
+        }
+      ],
+      "validation": "PASS: complete patch series replayed on the published upstream revision using a temporary Git index"
+    },
+    {
+      "project": "system/libhwbinder",
+      "base": "2f5282448223b97c541181a5b94a05c2ac17ff17",
+      "base_tree": "901e90f23d898265adf60c8645216ede9b308a27",
+      "target_tree": "793cdd4783ea701e91a72efe001b0dc67f1dc592",
+      "upstream_url": "https://android.googlesource.com/platform/system/libhwbinder",
+      "upstream_revision": "refs/tags/android-17.0.0_r1",
+      "applied_head": "7671e7e9a812e5348ec913df18db8796169803f6",
+      "applied_base": "2f5282448223b97c541181a5b94a05c2ac17ff17",
+      "patches": [
+        {
+          "file": "system/libhwbinder/0001-Don-t-crash-Binder-threadpool-cannot-be-shrunk-after.patch",
+          "commit": "a4e7c6ad23afaa1f080a834cbaf8309a907be277",
+          "applied_commit": "7671e7e9a812e5348ec913df18db8796169803f6",
+          "subject": "Don't crash \"Binder threadpool cannot be shrunk after starting\"",
+          "patch_id": "319de593579fc0a1d8b2ac0a35f77529920859d8",
+          "sha256": "be231833abcca1351241c483ce614b91cff97e3308ec12d350e564f07ca6c6ef"
+        }
+      ],
+      "validation": "PASS: complete patch series replayed on the published upstream revision using a temporary Git index"
+    },
+    {
+      "project": "system/memory/libmeminfo",
+      "base": "d59c960b1fb93377bf68664918031ea5fe709f89",
+      "base_tree": "81be76cdd883a576c6cef820d0ebaa6652404294",
+      "target_tree": "234e8c9c2bcfb569733bbabff89a4f7014a83f88",
+      "upstream_url": "https://android.googlesource.com/platform/system/memory/libmeminfo",
+      "upstream_revision": "refs/tags/android-17.0.0_r1",
+      "applied_head": "ca5378a3826e226970f1da341e8233849f72d42d",
+      "applied_base": "d59c960b1fb93377bf68664918031ea5fe709f89",
+      "patches": [
+        {
+          "file": "system/memory/libmeminfo/0001-libmeminfo-Handle-unavailable-GPU-memory-BPF-maps-witho.patch",
+          "commit": "065b90ab5165c87ff4dd6d7a5d37b4093c6f681c",
+          "applied_commit": "ca5378a3826e226970f1da341e8233849f72d42d",
+          "subject": "libmeminfo: Handle unavailable GPU memory BPF maps without aborting",
+          "patch_id": "18cd1d81d0d0cb1880adc4f95d55cd0a123aeac0",
+          "sha256": "8f465b8652a707c6626c585c525a80f04ddd9c36d5a54a51d59e7273989da46c"
+        }
+      ],
+      "validation": "PASS: complete patch series replayed on the published upstream revision using a temporary Git index"
+    },
+    {
+      "project": "system/memory/lmkd",
+      "base": "c3601e823bd07c9c190f67e2f9bc7486e4978328",
+      "base_tree": "1cf51170300e76591f6d630bd2c6fc1debb80cbf",
+      "target_tree": "eda4da0c3a29b8e31c6b982f76ddd7ce93d3b7c9",
+      "upstream_url": "https://android.googlesource.com/platform/system/memory/lmkd",
+      "upstream_revision": "refs/tags/android-17.0.0_r1",
+      "applied_head": "c09f0956c55cf357fa42b87ef2e8f4cee190ce84",
+      "applied_base": "c3601e823bd07c9c190f67e2f9bc7486e4978328",
+      "patches": [
+        {
+          "file": "system/memory/lmkd/0001-lmkd-retain-the-in-kernel-interface-when-monitoring-starts.patch",
+          "commit": "c09f0956c55cf357fa42b87ef2e8f4cee190ce84",
+          "applied_commit": "c09f0956c55cf357fa42b87ef2e8f4cee190ce84",
+          "subject": "lmkd: retain the in-kernel interface when monitoring starts",
+          "patch_id": "ab4428f82b12c85a0209bb9fb021a68cad5e441f",
+          "sha256": "28dade6ed3ff02024411bfe657135fd2e1eecf2548e24ef2762ce46645713891"
+        }
+      ],
+      "validation": "PASS: complete patch series replayed on the published upstream revision using a temporary Git index"
+    },
+    {
+      "project": "system/sepolicy",
+      "base": "50f04a0f2c10954c74fb4df1947db338332430d8",
+      "base_tree": "017df8bbad36a688812d0bebf2416685eb278fcd",
+      "target_tree": "4599e482f9e0815c2be6ecf76dcc4732e1d89b92",
+      "upstream_url": "https://github.com/LineageOS/android_system_sepolicy",
+      "upstream_revision": "refs/heads/lineage-24.0",
+      "applied_head": "9bc1df81e13dc1fc3419f0cd09ed148057fb59c2",
+      "applied_base": "d61fd80832f558d52de026097d30d695634e8b0f",
+      "patches": [
+        {
+          "file": "system/sepolicy/0001-sepolicy-allow-su-domain-in-user-builds.patch",
+          "commit": "9bc1df81e13dc1fc3419f0cd09ed148057fb59c2",
+          "applied_commit": "9bc1df81e13dc1fc3419f0cd09ed148057fb59c2",
+          "subject": "sepolicy: allow su domain in user builds",
+          "patch_id": "be42290b50924a5557daa3f7b79667ca4cd964ca",
+          "sha256": "289445ebe35c57ac8e5c709e34b285c8c0b0a1b6daba712fd70e566e255573c0"
+        }
+      ],
+      "validation": "PASS: complete patch series replayed on the published upstream revision using a temporary Git index"
+    },
+    {
+      "project": "system/tools/hidl",
+      "base": "5d0e05e6535fea94a674a359102bdd42944714f4",
+      "base_tree": "05360750054e12e55080101a14b8034c01cf9e49",
+      "target_tree": "cac0c899b3f97d32407654b83d0eb3481ee77b32",
+      "upstream_url": "https://android.googlesource.com/platform/system/tools/hidl",
+      "upstream_revision": "refs/tags/android-17.0.0_r1",
+      "applied_head": "39f9da0bcd3b1d6b32ed5d3e5081c57f21d7733c",
+      "applied_base": "5d0e05e6535fea94a674a359102bdd42944714f4",
+      "patches": [
+        {
+          "file": "system/tools/hidl/0001-Revert-Remove-android.frameworks.schedulerservice.patch",
+          "commit": "76941fd57da904c4518a15fa968a38c47524e0f7",
+          "applied_commit": "39f9da0bcd3b1d6b32ed5d3e5081c57f21d7733c",
+          "subject": "Revert \"Remove android.frameworks.schedulerservice\"",
+          "patch_id": "d58f309b5f2257295837a442cf3f9b956ce38c1b",
+          "sha256": "ae754d293a6f9571d76f89e978dade5631b4f22f926143c6746823d936701572"
+        }
+      ],
+      "validation": "PASS: complete patch series replayed on the published upstream revision using a temporary Git index"
+    },
+    {
+      "project": "system/tools/mkbootimg",
+      "base": "4a27dd13adf9846e12d585d6fe99a375ebb58396",
+      "base_tree": "79c702136b6587fe4d2097a462c64db9fbd49204",
+      "target_tree": "19a2b211dbcaf7bb9613461aa185a79c5dab3e75",
+      "upstream_url": "https://android.googlesource.com/platform/system/tools/mkbootimg",
+      "upstream_revision": "refs/tags/android-17.0.0_r1",
+      "applied_head": "da3a5a123dfead38ef580aab3844ab53ca43999c",
+      "applied_base": "4a27dd13adf9846e12d585d6fe99a375ebb58396",
+      "patches": [
+        {
+          "file": "system/tools/mkbootimg/0001-mkbootimg-add-support-for-dt.patch",
+          "commit": "da3a5a123dfead38ef580aab3844ab53ca43999c",
+          "applied_commit": "da3a5a123dfead38ef580aab3844ab53ca43999c",
+          "subject": "mkbootimg: add support for --dt",
+          "patch_id": "df166b86c13195c24347d978d521b20dcdd99c77",
+          "sha256": "844fc6e5efcd56573c1c1f3b24aeffdf5f92fa8db8b2233385a35420ab73cfb4"
+        }
+      ],
+      "validation": "PASS: complete patch series replayed on the published upstream revision using a temporary Git index"
+    },
+    {
+      "project": "vendor/lineage",
+      "base": "39b0e18717003d60942340aa9de88c89c1103424",
+      "base_tree": "497bb5768089f384ae03cccca3a717664d6d22bf",
+      "target_tree": "333ad53d8e414822b0e8205b20525fe2ec8d8c99",
+      "upstream_url": "https://github.com/LineageOS/android_vendor_lineage",
+      "upstream_revision": "refs/heads/lineage-24.0",
+      "applied_head": "0a756ed621ec3c838b4332b29b9b66d0e6df5880",
+      "applied_base": "5a1814d916321aecb72d60d13b5e52bc719251bd",
+      "patches": [
+        {
+          "file": "vendor/lineage/0001-Revert-kernel-Rip-out-GCC-support.patch",
+          "commit": "0a756ed621ec3c838b4332b29b9b66d0e6df5880",
+          "applied_commit": "0a756ed621ec3c838b4332b29b9b66d0e6df5880",
+          "subject": "Revert \"kernel: Rip out GCC support\"",
+          "patch_id": "e46714e70874e15e87be1052d79a864989463553",
+          "sha256": "bc584826f40b3bbde027a6bec926ca258c44b5ee3fb1fd0d77de1d8c77f66794"
+        }
+      ],
+      "validation": "PASS: complete patch series replayed on the published upstream revision using a temporary Git index"
     },
     {
       "project": "kernel/samsung/universal8890",
@@ -649,277 +1011,9 @@
       ],
       "base_tree": "8fe0d80ad40dd8f157b379eca962c3a822b68caf",
       "target_tree": "266f53a03f5fd93fbab22bcf4ec0fe1ed3c9f20c",
-      "validation": "PASS: exact tree replay; torch change passes static review and checkpatch; not compiled or device-tested. Earlier kernel testing is recorded in README.md."
-    },
-    {
-      "project": "packages/modules/Connectivity",
-      "base": "7c04d866538e6f689823b769fb5c1e614ca0e295",
-      "head": "88110bc860ca14bcf3a7cc31ca1b72853cb8f822",
-      "upstream_url": "https://github.com/LineageOS/android_packages_modules_Connectivity",
-      "upstream_branch": "lineage-24.0",
-      "patches": [
-        {
-          "file": "packages/modules/Connectivity/0001-Do-not-require-BTF-on-pre-5.15.patch",
-          "commit": "bf7c23ac4c4f893188516fb129f67f65b259efb7",
-          "subject": "Do not require BTF on pre-5.15",
-          "patch_id": "b8849bc9666f257a64555bf5d14c19c60bdc4e4a",
-          "sha256": "154bfabc45a35e16d9c1d5c393361f34ecde1a6e4b8cd23880aa976a085920bd"
-        },
-        {
-          "file": "packages/modules/Connectivity/0002-bpf-Honor-explicit-backport-capabilities.patch",
-          "commit": "6c0058e22b9614c4789c5ff7caf5dd799d5ca555",
-          "subject": "bpf: Honor explicit backport capabilities over platform minimums",
-          "patch_id": "1b0f748631f543a986303f950f9366cf48fe9029",
-          "sha256": "7ecf7fa05a138c7579890eeb7a858a679d156afa0945708cbc31d4bc0786de62"
-        },
-        {
-          "file": "packages/modules/Connectivity/0003-bpf-Retain-5.4-programs-on-Android-17.patch",
-          "commit": "0f06a7752a62cd8f83cdc6c1090f75dbd5073552",
-          "subject": "bpf: Retain 5.4 traffic-accounting programs on Android 17",
-          "patch_id": "577261e2ccbb199ec4dbc209096ae00f4c062995",
-          "sha256": "8130f8be28caddaf36ebdac5b10c8ef8dd50853c2136b14849e097adbe2980cc"
-        },
-        {
-          "file": "packages/modules/Connectivity/0004-Connectivity-Gate-event-consumers-on-BPF-capabilities.patch",
-          "commit": "88110bc860ca14bcf3a7cc31ca1b72853cb8f822",
-          "subject": "Connectivity: Gate new event consumers on loaded BPF capabilities",
-          "patch_id": "1fc6cfd392b42c74c1d18415b88262916a97ff3e",
-          "sha256": "f7dfb6752c1c04a2f15848ecdcf66e7046c3e3987a8f9c61ab5c26e13cfd3014"
-        }
-      ],
-      "base_tree": "4e2d6c2239517523197b69022f0d12c316e5d55e",
-      "target_tree": "9aa10cac8f0af526af94dfd9dcb641a3063fb2d3",
-      "validation": "PASS: exact tree replay"
-    },
-    {
-      "project": "system/core",
-      "base": "65d661b1a536701e8b118be4e9728d7b5ca727c9",
-      "head": "4c64d0b4bd05a8342edd424a216fb729044c8f76",
-      "upstream_url": "https://github.com/LineageOS/android_system_core",
-      "upstream_branch": "lineage-24.0",
-      "patches": [
-        {
-          "file": "system/core/0001-Fix-support-for-devices-without-cgroupv2-support.patch",
-          "commit": "2328d4db60c166c8ab6224a5b930c5c78e100949",
-          "subject": "Fix support for devices without cgroupv2 support",
-          "patch_id": "aeb1589d2a3be51909cf01940d9a3ebc65d414be",
-          "sha256": "3d92a63390a35dd5a8d6d20d59aa2eb5bf802a02a761e5710747d04fc0ea3b80"
-        },
-        {
-          "file": "system/core/0002-Revert-libprocessgroup-CgroupSetup-should-fail-if-a-.patch",
-          "commit": "fffb3f420f5615e59d93279b5a2d1ceb52324a89",
-          "subject": "Revert \"libprocessgroup: CgroupSetup should fail if a required controller fails to mount\"",
-          "patch_id": "ab163a60d30b4c19d3d3043e64e7fbb2cac42857",
-          "sha256": "76e6248692b7a1fa5f0c78684bcfa37a753b574ec5b969dd09e6602e945393a1"
-        },
-        {
-          "file": "system/core/0003-Camera-Add-feature-extensions.patch",
-          "commit": "4c64d0b4bd05a8342edd424a216fb729044c8f76",
-          "subject": "Camera: Add feature extensions",
-          "patch_id": "14320c82cd4654cd99c2c35fe8f77b03c0a686df",
-          "sha256": "e0fd312e64c00606ff9930a9538afc29a938a54a9218acc273cb30e8987f8e7f"
-        }
-      ],
-      "base_tree": "6fa7b04988888f4e9f91a14b9de8019db08850dc",
-      "target_tree": "ce11ac465e23f395f0d8f8a0c3ad27ebe860effa",
-      "validation": "PASS: exact tree replay"
-    },
-    {
-      "project": "system/libhidl",
-      "base": "061055fc4dad78e5d25a77d9217001794656f16b",
-      "head": "244884e2eec8ff0dbb41096c97c72a442cfbc217",
-      "upstream_url": "https://android.googlesource.com/platform/system/libhidl",
-      "upstream_branch": "lineage-24.0",
-      "patches": [
-        {
-          "file": "system/libhidl/0001-Revert-delete-gBn-sConstructorMap.patch",
-          "commit": "244884e2eec8ff0dbb41096c97c72a442cfbc217",
-          "subject": "Revert \"delete gBn/sConstructorMap\"",
-          "patch_id": "7e2150d1d3d35c313b57e9da38b8f131fa5cfd81",
-          "sha256": "43f6d5caa7e01ab2d0a1246cd7aa77c33b48879aec07d61a5d0a09ee4caf8cc6"
-        }
-      ],
-      "base_tree": "f57b82cf0599f5e462f5ca2808e84f45547ebb3a",
-      "target_tree": "59d019f30151892180ee8b6190dd95b1bc318034",
-      "validation": "PASS: exact tree replay"
-    },
-    {
-      "project": "system/libhwbinder",
-      "base": "2f5282448223b97c541181a5b94a05c2ac17ff17",
-      "head": "a4e7c6ad23afaa1f080a834cbaf8309a907be277",
-      "upstream_url": "https://android.googlesource.com/platform/system/libhwbinder",
-      "upstream_branch": "lineage-24.0",
-      "patches": [
-        {
-          "file": "system/libhwbinder/0001-Don-t-crash-Binder-threadpool-cannot-be-shrunk-after.patch",
-          "commit": "a4e7c6ad23afaa1f080a834cbaf8309a907be277",
-          "subject": "Don't crash \"Binder threadpool cannot be shrunk after starting\"",
-          "patch_id": "319de593579fc0a1d8b2ac0a35f77529920859d8",
-          "sha256": "be231833abcca1351241c483ce614b91cff97e3308ec12d350e564f07ca6c6ef"
-        }
-      ],
-      "base_tree": "901e90f23d898265adf60c8645216ede9b308a27",
-      "target_tree": "793cdd4783ea701e91a72efe001b0dc67f1dc592",
-      "validation": "PASS: exact tree replay"
-    },
-    {
-      "project": "system/memory/libmeminfo",
-      "base": "d59c960b1fb93377bf68664918031ea5fe709f89",
-      "head": "065b90ab5165c87ff4dd6d7a5d37b4093c6f681c",
-      "upstream_url": "https://android.googlesource.com/platform/system/memory/libmeminfo",
-      "upstream_branch": "lineage-24.0",
-      "patches": [
-        {
-          "file": "system/memory/libmeminfo/0001-libmeminfo-Handle-unavailable-GPU-memory-BPF-maps-witho.patch",
-          "commit": "065b90ab5165c87ff4dd6d7a5d37b4093c6f681c",
-          "subject": "libmeminfo: Handle unavailable GPU memory BPF maps without aborting",
-          "patch_id": "18cd1d81d0d0cb1880adc4f95d55cd0a123aeac0",
-          "sha256": "8f465b8652a707c6626c585c525a80f04ddd9c36d5a54a51d59e7273989da46c"
-        }
-      ],
-      "base_tree": "81be76cdd883a576c6cef820d0ebaa6652404294",
-      "target_tree": "234e8c9c2bcfb569733bbabff89a4f7014a83f88",
-      "validation": "PASS: exact tree replay"
-    },
-    {
-      "project": "system/sepolicy",
-      "base": "d61fd80832f558d52de026097d30d695634e8b0f",
-      "head": "9bc1df81e13dc1fc3419f0cd09ed148057fb59c2",
-      "upstream_url": "https://github.com/LineageOS/android_system_sepolicy",
-      "upstream_branch": "lineage-24.0",
-      "patches": [
-        {
-          "file": "system/sepolicy/0001-sepolicy-allow-su-domain-in-user-builds.patch",
-          "commit": "9bc1df81e13dc1fc3419f0cd09ed148057fb59c2",
-          "subject": "sepolicy: allow su domain in user builds",
-          "patch_id": "be42290b50924a5557daa3f7b79667ca4cd964ca",
-          "sha256": "289445ebe35c57ac8e5c709e34b285c8c0b0a1b6daba712fd70e566e255573c0"
-        }
-      ],
-      "base_tree": "e5fe6e943d26b99972f2f6221a7e92160f35b11c",
-      "target_tree": "e45e84e7c7dbda4eb6a0da899798d601eaa49c47",
-      "validation": "PASS: exact tree replay"
-    },
-    {
-      "project": "system/tools/hidl",
-      "base": "5d0e05e6535fea94a674a359102bdd42944714f4",
-      "head": "76941fd57da904c4518a15fa968a38c47524e0f7",
-      "upstream_url": "https://android.googlesource.com/platform/system/tools/hidl",
-      "upstream_branch": "lineage-24.0",
-      "patches": [
-        {
-          "file": "system/tools/hidl/0001-Revert-Remove-android.frameworks.schedulerservice.patch",
-          "commit": "76941fd57da904c4518a15fa968a38c47524e0f7",
-          "subject": "Revert \"Remove android.frameworks.schedulerservice\"",
-          "patch_id": "d58f309b5f2257295837a442cf3f9b956ce38c1b",
-          "sha256": "ae754d293a6f9571d76f89e978dade5631b4f22f926143c6746823d936701572"
-        }
-      ],
-      "base_tree": "05360750054e12e55080101a14b8034c01cf9e49",
-      "target_tree": "cac0c899b3f97d32407654b83d0eb3481ee77b32",
-      "validation": "PASS: exact tree replay"
-    },
-    {
-      "project": "system/tools/mkbootimg",
-      "base": "4a27dd13adf9846e12d585d6fe99a375ebb58396",
-      "head": "da3a5a123dfead38ef580aab3844ab53ca43999c",
-      "upstream_url": "https://android.googlesource.com/platform/system/tools/mkbootimg",
-      "upstream_branch": "lineage-24.0",
-      "patches": [
-        {
-          "file": "system/tools/mkbootimg/0001-mkbootimg-add-support-for-dt.patch",
-          "commit": "da3a5a123dfead38ef580aab3844ab53ca43999c",
-          "subject": "mkbootimg: add support for --dt",
-          "patch_id": "df166b86c13195c24347d978d521b20dcdd99c77",
-          "sha256": "844fc6e5efcd56573c1c1f3b24aeffdf5f92fa8db8b2233385a35420ab73cfb4"
-        }
-      ],
-      "base_tree": "79c702136b6587fe4d2097a462c64db9fbd49204",
-      "target_tree": "19a2b211dbcaf7bb9613461aa185a79c5dab3e75",
-      "validation": "PASS: exact tree replay"
-    },
-    {
-      "project": "vendor/lineage",
-      "base": "5a1814d916321aecb72d60d13b5e52bc719251bd",
-      "head": "0a756ed621ec3c838b4332b29b9b66d0e6df5880",
-      "upstream_url": "https://github.com/LineageOS/android_vendor_lineage",
-      "upstream_branch": "lineage-24.0",
-      "patches": [
-        {
-          "file": "vendor/lineage/0001-Revert-kernel-Rip-out-GCC-support.patch",
-          "commit": "0a756ed621ec3c838b4332b29b9b66d0e6df5880",
-          "subject": "Revert \"kernel: Rip out GCC support\"",
-          "patch_id": "e46714e70874e15e87be1052d79a864989463553",
-          "sha256": "bc584826f40b3bbde027a6bec926ca258c44b5ee3fb1fd0d77de1d8c77f66794"
-        }
-      ],
-      "base_tree": "c01f8463814d1c009edac911cafbe47c979423a9",
-      "target_tree": "01f391cc8635e27b4de8d80e04e7e03dec35b426",
-      "validation": "Compiler selection and kernel component checks passed; full ROM build left to user."
-    },
-    {
-      "project": "system/memory/lmkd",
-      "base": "c3601e823bd07c9c190f67e2f9bc7486e4978328",
-      "head": "c09f0956c55cf357fa42b87ef2e8f4cee190ce84",
-      "upstream_url": "https://android.googlesource.com/platform/system/memory/lmkd",
-      "upstream_branch": "lineage-24.0",
-      "patches": [
-        {
-          "file": "system/memory/lmkd/0001-lmkd-retain-the-in-kernel-interface-when-monitoring-starts.patch",
-          "commit": "c09f0956c55cf357fa42b87ef2e8f4cee190ce84",
-          "subject": "lmkd: retain the in-kernel interface when monitoring starts",
-          "patch_id": "ab4428f82b12c85a0209bb9fb021a68cad5e441f",
-          "sha256": "28dade6ed3ff02024411bfe657135fd2e1eecf2548e24ef2762ce46645713891"
-        }
-      ],
-      "base_tree": "1cf51170300e76591f6d630bd2c6fc1debb80cbf",
-      "target_tree": "eda4da0c3a29b8e31c6b982f76ddd7ce93d3b7c9",
-      "validation": "Patch replay and whitespace checks pass; no build run. Runtime validation pending user build."
-    },
-    {
-      "project": "external/wpa_supplicant_8",
-      "base": "4d70ee052a9f65038a24ec7ea2f2bb3f92b17277",
-      "head": "dd3b47be62d159778382af2900bca2310a662eef",
-      "upstream_url": "https://github.com/LineageOS/android_external_wpa_supplicant_8",
-      "upstream_branch": "lineage-24.0",
-      "patches": [
-        {
-          "file": "external/wpa_supplicant_8/0001-Supplicant-AIDL-accept-successful-driver-command-replies.patch",
-          "commit": "dd3b47be62d159778382af2900bca2310a662eef",
-          "subject": "Supplicant AIDL: accept successful driver command replies",
-          "patch_id": "d18dbed016f44a27465ab6130a24fd1eb62059df",
-          "sha256": "2dd4eaf23765ece67d149cc98a3dea554c45c0cb3b708c0960fae94972c8b165"
-        }
-      ],
-      "base_tree": "9d58a96a986dd304d27575a493351049b06148e7",
-      "target_tree": "33af90b22b4cce86e259d3f304f693dce6137b30",
-      "validation": "Patch replay and whitespace checks pass; runtime test awaits user build of wpa_supplicant."
-    },
-    {
-      "project": "packages/modules/Nfc",
-      "base": "51754af96e392ad895e4a37762c1e55ba209787e",
-      "head": "deb71fb00d5ff849139ab874de99c3d19d4de624",
-      "upstream_url": "https://github.com/LineageOS/android_packages_modules_Nfc",
-      "upstream_branch": "lineage-24.0",
-      "patches": [
-        {
-          "file": "packages/modules/Nfc/0001-Nfc-restore-screen-gated-polling-on-NCI-1.x-controllers.patch",
-          "commit": "1ab38ce4c4860ad6ac0d5085b14f086690d3b3be",
-          "subject": "Nfc: restore screen-gated polling on NCI 1.x controllers",
-          "patch_id": "3c46b28f08f8cb62d04f5298828b1c9263b62c7d",
-          "sha256": "7ae15079cf0bc1bae56737e9f4f3b8689e8348cb8b5c3be022682a5bf23cf4e9"
-        },
-        {
-          "file": "packages/modules/Nfc/0002-Nfc-abort-polling-transactions-when-the-controller-stops-responding.patch",
-          "commit": "deb71fb00d5ff849139ab874de99c3d19d4de624",
-          "subject": "Nfc: abort polling transactions when the controller stops responding",
-          "patch_id": "8c75ec61a05fe1377be960be78eb3a53d04be867",
-          "sha256": "e057d9f1cfb15b6de6fe66cd28aa16e60878590aa75a67eedee66725196bc092"
-        }
-      ],
-      "base_tree": "7887fe5eb645b70c373a4aab3f81618e043ddfd5",
-      "target_tree": "6185cac765cc9c269979ec749a46948305e63a98",
-      "validation": "PASS: exact tree replay; 393 screen-policy and 318 native recovery host assertions. Device NFC/card-reading and unplugged suspend verification remain pending."
+      "validation": "PASS: exact tree replay; torch change passes static review and checkpatch; not compiled or device-tested. Earlier kernel testing is recorded in README.md.",
+      "apply_with_script": false,
+      "note": "Historical kernel patches; already committed on the kernel lineage-24.0 branch. Do not apply again."
     }
   ]
 }

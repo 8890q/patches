@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <!-- Device trees -->
+  <project name="8890q/android_device_samsung_herolte" path="device/samsung/herolte" revision="lineage-24.0" remote="private" />
+  <project name="8890q/android_device_samsung_hero2lte" path="device/samsung/hero2lte" revision="lineage-24.0" remote="private" />
+  <project name="8890q/android_device_samsung_universal8890-common" path="device/samsung/universal8890-common" revision="lineage-24.0" remote="private" />
+
+  <!-- Kernel and vendor blobs -->
+  <project name="8890q/android_kernel_samsung_universal8890" path="kernel/samsung/universal8890" revision="lineage-24.0" remote="private" />
+  <project name="8890q/proprietary_vendor_samsung" path="vendor/samsung" revision="lineage-24.0" remote="private" />
+
+  <!-- Samsung policy and audio HAL -->
+  <project name="8890q/android_device_samsung_slsi_sepolicy" path="device/samsung_slsi/sepolicy" revision="lineage-24.0" remote="private" />
+  <project name="8890q/android_hardware_samsung" path="hardware/samsung" revision="lineage-24.0" remote="private" />
+
+  <!-- These BSP repositories have no lineage-24.0 branch. -->
+  <project name="8890q/android_hardware_samsung_slsi-linaro_config" path="hardware/samsung_slsi-linaro/config" revision="lineage-23.2" remote="private" />
+  <project name="8890q/android_hardware_samsung_slsi-linaro_exynos" path="hardware/samsung_slsi-linaro/exynos" revision="lineage-23.2" remote="private" />
+  <project name="8890q/android_hardware_samsung_slsi-linaro_exynos5" path="hardware/samsung_slsi-linaro/exynos5" revision="lineage-23.2" remote="private" />
+  <project name="8890q/android_hardware_samsung_slsi-linaro_graphics" path="hardware/samsung_slsi-linaro/graphics" revision="lineage-23.2" remote="private" />
+  <project name="8890q/android_hardware_samsung_slsi-linaro_openmax" path="hardware/samsung_slsi-linaro/openmax" revision="lineage-23.2" remote="private" />
+
+  <!-- ROM patches -->
+  <project name="8890q/patches" path="legacy_support_patches" revision="lineage-24.0" remote="private" />
+
+  <!-- GCC 4.9 toolchains for the legacy kernel -->
+  <project name="LineageOS/android_prebuilts_gcc_linux-x86_aarch64_aarch64-linux-android-4.9" path="prebuilts/gcc/linux-x86/aarch64/aarch64-linux-android-4.9" revision="lineage-19.1" remote="github" clone-depth="1" />
+  <project name="LineageOS/android_prebuilts_gcc_linux-x86_arm_arm-linux-androideabi-4.9" path="prebuilts/gcc/linux-x86/arm/arm-linux-androideabi-4.9" revision="lineage-19.1" remote="github" clone-depth="1" />
+
+  <!-- Keep the existing MindTheGapps source. -->
+  <remote name="mindthegapps" fetch="https://gitlab.com/MindTheGapps/" />
+  <project name="vendor_gapps" path="vendor/gapps" revision="cinnamonbun" remote="mindthegapps" />
+</manifest>

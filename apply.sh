@@ -1,59 +1,26 @@
 #!/bin/bash
-#
-# By acroreiser, 2026
-#
-# Usage:
-#  1. clone https://github.com/Ultra-Legacy-Hippeastrum/legacy_support_patches to the root of your LineageOS source tree
-#  2. cd to the root of your LineageOS source tree and run './legacy_support_patches/apply.sh'
-#
-# You may need to 'chmod +x ./legacy_support_patches/apply.sh' if you got permission denial.
+# Original patch collection by acroreiser, 2026.
+# Run from the LineageOS source root on an unpatched checkout.
+set -euo pipefail
 
-apply_patch() {
-	WHERE=$1
-	WHAT=$2
-	TOP_DIR=$PWD
+TOP_DIR="$PWD"
+PATCH_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
 
-    cd $WHERE
-
-	if [ "$(cat $WHAT | patch --dry-run -Np1 | grep FAILED)" != "" ] || [ "$(cat $WHAT | patch --dry-run -Np1 | grep "patch detected")" != "" ];
-	then
-		cat $WHAT | patch --dry-run -Np1
-        echo "ABORT: failed to apply $WHAT in $WHERE"
-		exit 1
-	fi
-
-	git am -3 --ignore-whitespace < $WHAT
-
-    cd $TOP_DIR
-}
+if [[ ! -d "$TOP_DIR/.repo" ]]; then
+    echo "Run this script from the LineageOS source root." >&2
+    exit 1
+fi
 
 apply_patches_for() {
-	WHERE=$1
-	TOP_DIR=$PWD
+    local project="$1"
+    local patch
+    local -a patches=("$PATCH_DIR/$project"/0*.patch)
 
-    echo "Patches for $WHERE"
-
-    cd $TOP_DIR/legacy_support_patches/$WHERE
-
-	for file in *.patch; do
-    	[ -e "$file" ] || continue
-
-    	if [[ "$file" != 0* ]]; then
-    	    echo "Ignoring: $file"
-    	    continue
-    	fi
-
-    	WHAT=$(realpath $file)
-	    cd $TOP_DIR
-    	apply_patch $WHERE $WHAT
-	    cd $TOP_DIR/legacy_support_patches/$WHERE
-
-	done
-
-    echo "    success"
-    echo ""
-
-    cd $TOP_DIR
+    [[ -e "${patches[0]}" ]] || return 0
+    echo "Patches for $project"
+    for patch in "${patches[@]}"; do
+        git -C "$TOP_DIR/$project" am -3 --ignore-whitespace "$patch"
+    done
 }
 
 apply_patches_for bionic
@@ -81,7 +48,6 @@ apply_patches_for system/memory/lmkd
 apply_patches_for system/sepolicy
 apply_patches_for system/tools/hidl
 apply_patches_for system/tools/mkbootimg
-
 apply_patches_for vendor/lineage
 
 echo "done"
